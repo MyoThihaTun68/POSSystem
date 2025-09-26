@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Print Styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .receipt-paper {
+    width: 80mm;
+    margin: 0 auto;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    line-height: 1.4;
+    color: black;
+    background: white;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+  }
+  
+  * {
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+}
+
+.receipt-paper {
+  font-family: 'Courier New', monospace;
+  max-width: 320px;
+  margin: 0 auto;
+}
